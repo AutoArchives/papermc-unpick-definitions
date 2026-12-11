@@ -206,7 +206,6 @@ group int vk_physical_device_type
 
 # VulkanCommandEncoder
 group int vk_semaphore_type
-	org.lwjgl.vulkan.VK12.VK_SEMAPHORE_TYPE_BINARY
 	org.lwjgl.vulkan.VK12.VK_SEMAPHORE_TYPE_TIMELINE
 
 group int vk_command_pool_create_flags
@@ -285,6 +284,9 @@ group int vk_access_mask_legacy
 	org.lwjgl.vulkan.VK10.VK_ACCESS_COLOR_ATTACHMENT_WRITE_BIT
 	org.lwjgl.vulkan.VK10.VK_ACCESS_DEPTH_STENCIL_ATTACHMENT_READ_BIT
 	org.lwjgl.vulkan.VK10.VK_ACCESS_DEPTH_STENCIL_ATTACHMENT_WRITE_BIT
+	org.lwjgl.vulkan.VK10.VK_ACCESS_MEMORY_READ_BIT
+	org.lwjgl.vulkan.VK10.VK_ACCESS_MEMORY_WRITE_BIT
+	org.lwjgl.vulkan.KHRSynchronization2.VK_ACCESS_NONE_KHR
 
 group int vk_dependency_flags
 	@flags
@@ -304,10 +306,6 @@ group int vk_attachment_load_op
 	org.lwjgl.vulkan.VK10.VK_ATTACHMENT_LOAD_OP_LOAD
 	org.lwjgl.vulkan.VK10.VK_ATTACHMENT_LOAD_OP_CLEAR
 	org.lwjgl.vulkan.VK10.VK_ATTACHMENT_LOAD_OP_DONT_CARE
-
-group int vk_rendering_flags
-	@flags
-	org.lwjgl.vulkan.KHRDynamicRendering.VK_RENDERING_CONTENTS_SECONDARY_COMMAND_BUFFERS_BIT_KHR
 
 group int vk_query_result_flags
 	@flags
@@ -360,7 +358,6 @@ group int vk_time_domain
 # VulkanGpuBuffer
 group int vk_sharing_mode
 	org.lwjgl.vulkan.VK10.VK_SHARING_MODE_EXCLUSIVE
-	org.lwjgl.vulkan.VK10.VK_SHARING_MODE_CONCURRENT
 
 group int vma_memory_usage
 	org.lwjgl.util.vma.Vma.VMA_MEMORY_USAGE_AUTO_PREFER_DEVICE
@@ -396,23 +393,14 @@ group int vk_queue_family_index
 
 # VulkanGpuTexture
 group int vk_image_type
-	org.lwjgl.vulkan.VK10.VK_IMAGE_TYPE_1D
 	org.lwjgl.vulkan.VK10.VK_IMAGE_TYPE_2D
-	org.lwjgl.vulkan.VK10.VK_IMAGE_TYPE_3D
 
 group int vk_image_tiling
 	org.lwjgl.vulkan.VK10.VK_IMAGE_TILING_OPTIMAL
-	org.lwjgl.vulkan.VK10.VK_IMAGE_TILING_LINEAR
 
 group int vk_image_create_flags
 	@flags
 	org.lwjgl.vulkan.VK10.VK_IMAGE_CREATE_CUBE_COMPATIBLE_BIT
-
-group int vk_access_mask_legacy
-	@flags
-	org.lwjgl.vulkan.KHRSynchronization2.VK_ACCESS_NONE_KHR
-	org.lwjgl.vulkan.VK10.VK_ACCESS_MEMORY_READ_BIT
-	org.lwjgl.vulkan.VK10.VK_ACCESS_MEMORY_WRITE_BIT
 
 group int vk_image_view_type
 	org.lwjgl.vulkan.VK10.VK_IMAGE_VIEW_TYPE_2D
@@ -430,7 +418,6 @@ group int vk_query_type
 # VulkanRenderPass
 group int vk_pipeline_bind_point
 	org.lwjgl.vulkan.VK10.VK_PIPELINE_BIND_POINT_GRAPHICS
-	org.lwjgl.vulkan.VK10.VK_PIPELINE_BIND_POINT_COMPUTE
 
 group int vk_index_type
 	org.lwjgl.vulkan.VK10.VK_INDEX_TYPE_UINT16
@@ -450,11 +437,9 @@ group int vk_vertex_input_rate
 group int vk_cull_mode_flags
 	@flags
 	org.lwjgl.vulkan.VK10.VK_CULL_MODE_NONE
-	org.lwjgl.vulkan.VK10.VK_CULL_MODE_FRONT_BIT
 	org.lwjgl.vulkan.VK10.VK_CULL_MODE_BACK_BIT
 
 group int vk_front_face
-	org.lwjgl.vulkan.VK10.VK_FRONT_FACE_COUNTER_CLOCKWISE
 	org.lwjgl.vulkan.VK10.VK_FRONT_FACE_CLOCKWISE
 
 # VulkanUtils
@@ -490,7 +475,7 @@ group int vk_result
 # D3D12GpuSurface
 group int vk_external_memory_handle_type_flags
 	@flags
-		org.lwjgl.vulkan.VK11.VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D12_RESOURCE_BIT
+	org.lwjgl.vulkan.VK11.VK_EXTERNAL_MEMORY_HANDLE_TYPE_D3D12_RESOURCE_BIT
 
 group int vk_external_memory_feature_flags
 	@flags
@@ -609,10 +594,6 @@ target_method org.lwjgl.vulkan.VkMemoryBarrier2$Buffer srcAccessMask (J)Lorg/lwj
 target_method org.lwjgl.vulkan.VkMemoryBarrier2$Buffer dstAccessMask (J)Lorg/lwjgl/vulkan/VkMemoryBarrier2$Buffer;
 	param 0 vk_access_mask
 
-target_method org.lwjgl.vulkan.VkRenderingAttachmentInfo imageLayout (I)Lorg/lwjgl/vulkan/VkRenderingAttachmentInfo;
-	param 0 vk_image_layout
-target_method org.lwjgl.vulkan.VkRenderingAttachmentInfo$Buffer imageLayout (I)Lorg/lwjgl/vulkan/VkRenderingAttachmentInfo$Buffer;
-	param 0 vk_image_layout
 target_method org.lwjgl.vulkan.VK10 vkCmdClearColorImage (Lorg/lwjgl/vulkan/VkCommandBuffer;JILorg/lwjgl/vulkan/VkClearColorValue;Lorg/lwjgl/vulkan/VkImageSubresourceRange;)V
 	param 2 vk_image_layout
 target_method org.lwjgl.vulkan.VK10 vkCmdClearDepthStencilImage (Lorg/lwjgl/vulkan/VkCommandBuffer;JILorg/lwjgl/vulkan/VkClearDepthStencilValue;Lorg/lwjgl/vulkan/VkImageSubresourceRange;)V
@@ -625,20 +606,8 @@ target_method org.lwjgl.vulkan.VK10 vkCmdCopyImage (Lorg/lwjgl/vulkan/VkCommandB
 	param 2 vk_image_layout
 	param 4 vk_image_layout
 
-target_method org.lwjgl.vulkan.VkRenderingAttachmentInfo storeOp (I)Lorg/lwjgl/vulkan/VkRenderingAttachmentInfo;
-	param 0 vk_attachment_store_op
-target_method org.lwjgl.vulkan.VkRenderingAttachmentInfo$Buffer storeOp (I)Lorg/lwjgl/vulkan/VkRenderingAttachmentInfo$Buffer;
-	param 0 vk_attachment_store_op
 target_method org.lwjgl.vulkan.VkAttachmentDescription2 storeOp (I)Lorg/lwjgl/vulkan/VkAttachmentDescription2;
 	param 0 vk_attachment_store_op
-
-target_method org.lwjgl.vulkan.VkRenderingAttachmentInfo loadOp (I)Lorg/lwjgl/vulkan/VkRenderingAttachmentInfo;
-	param 0 vk_attachment_load_op
-target_method org.lwjgl.vulkan.VkRenderingAttachmentInfo$Buffer loadOp (I)Lorg/lwjgl/vulkan/VkRenderingAttachmentInfo$Buffer;
-	param 0 vk_attachment_load_op
-
-target_method org.lwjgl.vulkan.VkRenderingInfo flags (I)Lorg/lwjgl/vulkan/VkRenderingInfo;
-	param 0 vk_rendering_flags
 
 target_method org.lwjgl.vulkan.VK10 vkGetQueryPoolResults (Lorg/lwjgl/vulkan/VkDevice;JIILjava/nio/LongBuffer;JI)I
 	param 6 vk_query_result_flags
@@ -909,9 +878,6 @@ target_method org.lwjgl.vulkan.VkImportMemoryWin32HandleInfoKHR handleType (I)Lo
 	param 0 vk_external_memory_handle_type_flags
 
 target_field com.mojang.renderpearl.backend.vulkan.VulkanDebug$Enabled messenger J vk_handle
-
-target_method org.lwjgl.vulkan.VkRenderingAttachmentInfo$Buffer imageView (J)Lorg/lwjgl/vulkan/VkRenderingAttachmentInfo$Buffer;
-	param 0 vk_handle
 
 target_method org.lwjgl.vulkan.VkDescriptorImageInfo$Buffer sampler (J)Lorg/lwjgl/vulkan/VkDescriptorImageInfo$Buffer;
 	param 0 vk_handle

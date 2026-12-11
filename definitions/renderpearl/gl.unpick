@@ -24,19 +24,19 @@ group int gl_compare_op
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_GREATER
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_GEQUAL
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_ALWAYS
-	org.lwjgl.opengl.GL11.GL_NEVER
-	org.lwjgl.opengl.GL11.GL_NOTEQUAL
+	org.lwjgl.opengl.GL11C.GL_NEVER
+	org.lwjgl.opengl.GL11C.GL_NOTEQUAL
 
 group int gl_polygon_mode
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_LINE
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_FILL
 
 group int gl_blend_factor
-	org.lwjgl.opengl.GL11.GL_SRC_ALPHA_SATURATE
-	org.lwjgl.opengl.GL14.GL_CONSTANT_ALPHA
-	org.lwjgl.opengl.GL14.GL_CONSTANT_COLOR
-	org.lwjgl.opengl.GL14.GL_ONE_MINUS_CONSTANT_ALPHA
-	org.lwjgl.opengl.GL14.GL_ONE_MINUS_CONSTANT_COLOR
+	org.lwjgl.opengl.GL11C.GL_SRC_ALPHA_SATURATE
+	org.lwjgl.opengl.GL14C.GL_CONSTANT_ALPHA
+	org.lwjgl.opengl.GL14C.GL_CONSTANT_COLOR
+	org.lwjgl.opengl.GL14C.GL_ONE_MINUS_CONSTANT_ALPHA
+	org.lwjgl.opengl.GL14C.GL_ONE_MINUS_CONSTANT_COLOR
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_ZERO
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_ONE
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_DST_ALPHA
@@ -74,98 +74,98 @@ group int gl_sampler_address_mode
 
 group int gl_tex_format
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_DEPTH_COMPONENT
-	org.lwjgl.opengl.GL11.GL_STENCIL_INDEX
-	org.lwjgl.opengl.GL30.GL_DEPTH_STENCIL
+	org.lwjgl.opengl.GL11C.GL_STENCIL_INDEX
+	org.lwjgl.opengl.GL30C.GL_DEPTH_STENCIL
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_RED
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_RG
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_RGB
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_RGBA
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_BGR
 
-	org.lwjgl.opengl.GL30.GL_RED_INTEGER
-	org.lwjgl.opengl.GL30.GL_RG_INTEGER
-	org.lwjgl.opengl.GL30.GL_RGB_INTEGER
-	org.lwjgl.opengl.GL30.GL_RGBA_INTEGER
+	org.lwjgl.opengl.GL30C.GL_RED_INTEGER
+	org.lwjgl.opengl.GL30C.GL_RG_INTEGER
+	org.lwjgl.opengl.GL30C.GL_RGB_INTEGER
+	org.lwjgl.opengl.GL30C.GL_RGBA_INTEGER
 
 group int gl_internal_tex_format
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_DEPTH_COMPONENT
-	org.lwjgl.opengl.GL11.GL_STENCIL_INDEX
-	org.lwjgl.opengl.GL30.GL_DEPTH_STENCIL
+	org.lwjgl.opengl.GL11C.GL_STENCIL_INDEX
+	org.lwjgl.opengl.GL30C.GL_DEPTH_STENCIL
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_RED
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_RG
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_RGB
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_RGBA
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_BGR
 
-	org.lwjgl.opengl.GL30.GL_RED_INTEGER
-	org.lwjgl.opengl.GL30.GL_RG_INTEGER
-	org.lwjgl.opengl.GL30.GL_RGB_INTEGER
-	org.lwjgl.opengl.GL30.GL_RGBA_INTEGER
+	org.lwjgl.opengl.GL30C.GL_RED_INTEGER
+	org.lwjgl.opengl.GL30C.GL_RG_INTEGER
+	org.lwjgl.opengl.GL30C.GL_RGB_INTEGER
+	org.lwjgl.opengl.GL30C.GL_RGBA_INTEGER
 
-	org.lwjgl.opengl.GL14.GL_DEPTH_COMPONENT16
+	org.lwjgl.opengl.GL14C.GL_DEPTH_COMPONENT16
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_DEPTH_COMPONENT24
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_DEPTH_COMPONENT32
-	org.lwjgl.opengl.GL30.GL_DEPTH_COMPONENT32F
-	org.lwjgl.opengl.GL30.GL_DEPTH32F_STENCIL8
-	org.lwjgl.opengl.GL30.GL_DEPTH24_STENCIL8
+	org.lwjgl.opengl.GL30C.GL_DEPTH_COMPONENT32F
+	org.lwjgl.opengl.GL30C.GL_DEPTH32F_STENCIL8
+	org.lwjgl.opengl.GL30C.GL_DEPTH24_STENCIL8
 
-	org.lwjgl.opengl.GL30.GL_STENCIL_INDEX8
+	org.lwjgl.opengl.GL30C.GL_STENCIL_INDEX8
 
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_RGBA8
-	org.lwjgl.opengl.GL11.GL_RGB10_A2
-	org.lwjgl.opengl.GL33.GL_RGB10_A2UI
-	org.lwjgl.opengl.GL11.GL_RGBA16
-	org.lwjgl.opengl.GL30.GL_R11F_G11F_B10F
+	org.lwjgl.opengl.GL11C.GL_RGB10_A2
+	org.lwjgl.opengl.GL33C.GL_RGB10_A2UI
+	org.lwjgl.opengl.GL11C.GL_RGBA16
+	org.lwjgl.opengl.GL30C.GL_R11F_G11F_B10F
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_R8
-	org.lwjgl.opengl.GL30.GL_R16
-	org.lwjgl.opengl.GL30.GL_RG8
-	org.lwjgl.opengl.GL30.GL_RG16
-	org.lwjgl.opengl.GL30.GL_R16F
-	org.lwjgl.opengl.GL30.GL_R32F
-	org.lwjgl.opengl.GL30.GL_RG16F
-	org.lwjgl.opengl.GL30.GL_RG32F
-	org.lwjgl.opengl.GL30.GL_RGBA32F
-	org.lwjgl.opengl.GL30.GL_RGBA16F
-	org.lwjgl.opengl.GL30.GL_R8I
-	org.lwjgl.opengl.GL30.GL_R8UI
-	org.lwjgl.opengl.GL30.GL_R16I
-	org.lwjgl.opengl.GL30.GL_R16UI
-	org.lwjgl.opengl.GL30.GL_R32I
-	org.lwjgl.opengl.GL30.GL_R32UI
-	org.lwjgl.opengl.GL30.GL_RG8I
-	org.lwjgl.opengl.GL30.GL_RG8UI
-	org.lwjgl.opengl.GL30.GL_RG16I
-	org.lwjgl.opengl.GL30.GL_RG16UI
-	org.lwjgl.opengl.GL30.GL_RG32I
-	org.lwjgl.opengl.GL30.GL_RG32UI
-	org.lwjgl.opengl.GL30.GL_RGBA32UI
-	org.lwjgl.opengl.GL30.GL_RGB32UI
-	org.lwjgl.opengl.GL30.GL_RGBA16UI
-	org.lwjgl.opengl.GL30.GL_RGBA8UI
-	org.lwjgl.opengl.GL30.GL_RGBA32I
-	org.lwjgl.opengl.GL30.GL_RGB32I
-	org.lwjgl.opengl.GL30.GL_RGBA16I
-	org.lwjgl.opengl.GL30.GL_RGBA8I
-	org.lwjgl.opengl.GL31.GL_R8_SNORM
-	org.lwjgl.opengl.GL31.GL_RG8_SNORM
-	org.lwjgl.opengl.GL31.GL_RGBA8_SNORM
-	org.lwjgl.opengl.GL31.GL_R16_SNORM
-	org.lwjgl.opengl.GL31.GL_RG16_SNORM
-	org.lwjgl.opengl.GL31.GL_RGBA16_SNORM
+	org.lwjgl.opengl.GL30C.GL_R16
+	org.lwjgl.opengl.GL30C.GL_RG8
+	org.lwjgl.opengl.GL30C.GL_RG16
+	org.lwjgl.opengl.GL30C.GL_R16F
+	org.lwjgl.opengl.GL30C.GL_R32F
+	org.lwjgl.opengl.GL30C.GL_RG16F
+	org.lwjgl.opengl.GL30C.GL_RG32F
+	org.lwjgl.opengl.GL30C.GL_RGBA32F
+	org.lwjgl.opengl.GL30C.GL_RGBA16F
+	org.lwjgl.opengl.GL30C.GL_R8I
+	org.lwjgl.opengl.GL30C.GL_R8UI
+	org.lwjgl.opengl.GL30C.GL_R16I
+	org.lwjgl.opengl.GL30C.GL_R16UI
+	org.lwjgl.opengl.GL30C.GL_R32I
+	org.lwjgl.opengl.GL30C.GL_R32UI
+	org.lwjgl.opengl.GL30C.GL_RG8I
+	org.lwjgl.opengl.GL30C.GL_RG8UI
+	org.lwjgl.opengl.GL30C.GL_RG16I
+	org.lwjgl.opengl.GL30C.GL_RG16UI
+	org.lwjgl.opengl.GL30C.GL_RG32I
+	org.lwjgl.opengl.GL30C.GL_RG32UI
+	org.lwjgl.opengl.GL30C.GL_RGBA32UI
+	org.lwjgl.opengl.GL30C.GL_RGB32UI
+	org.lwjgl.opengl.GL30C.GL_RGBA16UI
+	org.lwjgl.opengl.GL30C.GL_RGBA8UI
+	org.lwjgl.opengl.GL30C.GL_RGBA32I
+	org.lwjgl.opengl.GL30C.GL_RGB32I
+	org.lwjgl.opengl.GL30C.GL_RGBA16I
+	org.lwjgl.opengl.GL30C.GL_RGBA8I
+	org.lwjgl.opengl.GL31C.GL_R8_SNORM
+	org.lwjgl.opengl.GL31C.GL_RG8_SNORM
+	org.lwjgl.opengl.GL31C.GL_RGBA8_SNORM
+	org.lwjgl.opengl.GL31C.GL_R16_SNORM
+	org.lwjgl.opengl.GL31C.GL_RG16_SNORM
+	org.lwjgl.opengl.GL31C.GL_RGBA16_SNORM
 
 group int gl_shader_type
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_VERTEX_SHADER
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_FRAGMENT_SHADER
 
 group int gl_stencil_op
-	org.lwjgl.opengl.GL11.GL_KEEP
-	org.lwjgl.opengl.GL11.GL_ZERO
+	org.lwjgl.opengl.GL11C.GL_KEEP
+	org.lwjgl.opengl.GL11C.GL_ZERO
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_REPLACE
-	org.lwjgl.opengl.GL11.GL_INCR
-	org.lwjgl.opengl.GL11.GL_DECR
-	org.lwjgl.opengl.GL11.GL_INVERT
-	org.lwjgl.opengl.GL14.GL_INCR_WRAP
-	org.lwjgl.opengl.GL14.GL_DECR_WRAP
+	org.lwjgl.opengl.GL11C.GL_INCR
+	org.lwjgl.opengl.GL11C.GL_DECR
+	org.lwjgl.opengl.GL11C.GL_INVERT
+	org.lwjgl.opengl.GL14C.GL_INCR_WRAP
+	org.lwjgl.opengl.GL14C.GL_DECR_WRAP
 
 group int gl_buffer_data_usage
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_STATIC_DRAW
@@ -190,7 +190,7 @@ group int gl_framebuffer_pos
 
 group int gl_face
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_FRONT
-	org.lwjgl.opengl.GL11.GL_BACK
+	org.lwjgl.opengl.GL11C.GL_BACK
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_FRONT_AND_BACK
 
 group int gl_texture
@@ -255,11 +255,11 @@ group int gl_pixel_type
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_INT
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_UNSIGNED_INT
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_FLOAT
-	org.lwjgl.opengl.GL30.GL_HALF_FLOAT
-	org.lwjgl.opengl.GL12.GL_UNSIGNED_INT_2_10_10_10_REV
-	org.lwjgl.opengl.GL30.GL_UNSIGNED_INT_10F_11F_11F_REV
-	org.lwjgl.opengl.GL30.GL_FLOAT_32_UNSIGNED_INT_24_8_REV
-	org.lwjgl.opengl.GL30.GL_UNSIGNED_INT_24_8
+	org.lwjgl.opengl.GL30C.GL_HALF_FLOAT
+	org.lwjgl.opengl.GL12C.GL_UNSIGNED_INT_2_10_10_10_REV
+	org.lwjgl.opengl.GL30C.GL_UNSIGNED_INT_10F_11F_11F_REV
+	org.lwjgl.opengl.GL30C.GL_FLOAT_32_UNSIGNED_INT_24_8_REV
+	org.lwjgl.opengl.GL30C.GL_UNSIGNED_INT_24_8
 
 group int gl_framebuffer_attachment
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_COLOR_ATTACHMENT0
@@ -291,7 +291,7 @@ group int gl_buffer_target
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_COPY_WRITE_BUFFER
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_PIXEL_UNPACK_BUFFER
 	com.mojang.renderpearl.backend.opengl.GlConst.GL_UNIFORM_BUFFER
-	org.lwjgl.opengl.GL31.GL_TEXTURE_BUFFER
+	org.lwjgl.opengl.GL31C.GL_TEXTURE_BUFFER
 	org.lwjgl.opengl.ARBDrawIndirect.GL_DRAW_INDIRECT_BUFFER
 
 # GlDebugLabel
@@ -299,13 +299,13 @@ group int gl_khr_label_identifier
 	org.lwjgl.opengl.KHRDebug.GL_BUFFER
 	org.lwjgl.opengl.KHRDebug.GL_SHADER
 	org.lwjgl.opengl.KHRDebug.GL_PROGRAM
-	org.lwjgl.opengl.GL11.GL_TEXTURE
+	org.lwjgl.opengl.GL11C.GL_TEXTURE
 
 group int gl_ext_label_identifier
 	org.lwjgl.opengl.EXTDebugLabel.GL_BUFFER_OBJECT_EXT
 	org.lwjgl.opengl.EXTDebugLabel.GL_SHADER_OBJECT_EXT
 	org.lwjgl.opengl.EXTDebugLabel.GL_PROGRAM_OBJECT_EXT
-	org.lwjgl.opengl.GL11.GL_TEXTURE
+	org.lwjgl.opengl.GL11C.GL_TEXTURE
 
 # GlDebug
 group int gl_debug_source
@@ -332,7 +332,7 @@ group int gl_debug_severity
 	org.lwjgl.opengl.KHRDebug.GL_DEBUG_SEVERITY_NOTIFICATION
 
 group int gl_hint_mode
-	org.lwjgl.opengl.GL11.GL_DONT_CARE
+	org.lwjgl.opengl.GL11C.GL_DONT_CARE
 
 # GlFence
 group int gl_fence_sync_condition
@@ -358,19 +358,17 @@ group int gl_index
 
 # GlQueryPool
 group int gl_query_counter_target
-	org.lwjgl.opengl.GL33.GL_TIMESTAMP
+	org.lwjgl.opengl.GL33C.GL_TIMESTAMP
 
 group int gl_query_object_pname
-	org.lwjgl.opengl.GL15.GL_QUERY_RESULT
-	org.lwjgl.opengl.GL15.GL_QUERY_RESULT_AVAILABLE
+	org.lwjgl.opengl.GL15C.GL_QUERY_RESULT
+	org.lwjgl.opengl.GL15C.GL_QUERY_RESULT_AVAILABLE
 
 # GlDevice
 group int gl_clip_origin
 	org.lwjgl.opengl.ARBClipControl.GL_LOWER_LEFT
-	org.lwjgl.opengl.ARBClipControl.GL_UPPER_LEFT
 
 group int gl_clip_depth
-	org.lwjgl.opengl.ARBClipControl.GL_NEGATIVE_ONE_TO_ONE
 	org.lwjgl.opengl.ARBClipControl.GL_ZERO_TO_ONE
 
 group int gl_error
@@ -402,24 +400,6 @@ group int gl_capability
 	org.lwjgl.opengl.KHRDebug.GL_DEBUG_OUTPUT
 	org.lwjgl.opengl.KHRDebug.GL_DEBUG_OUTPUT_SYNCHRONOUS
 
-group int gl_logic_op
-	org.lwjgl.opengl.GL11.GL_CLEAR
-	org.lwjgl.opengl.GL11.GL_SET
-	org.lwjgl.opengl.GL11.GL_COPY
-	org.lwjgl.opengl.GL11.GL_COPY_INVERTED
-	org.lwjgl.opengl.GL11.GL_NOOP
-	org.lwjgl.opengl.GL11.GL_INVERT
-	org.lwjgl.opengl.GL11.GL_AND
-	org.lwjgl.opengl.GL11.GL_NAND
-	org.lwjgl.opengl.GL11.GL_OR
-	org.lwjgl.opengl.GL11.GL_NOR
-	org.lwjgl.opengl.GL11.GL_XOR
-	org.lwjgl.opengl.GL11.GL_EQUIV
-	org.lwjgl.opengl.GL11.GL_AND_REVERSE
-	org.lwjgl.opengl.GL11.GL_AND_INVERTED
-	org.lwjgl.opengl.GL11.GL_OR_REVERSE
-	org.lwjgl.opengl.GL11.GL_OR_INVERTED
-
 group int gl_buffer
 	org.lwjgl.opengl.GL11C.GL_COLOR
 	org.lwjgl.opengl.GL11C.GL_DEPTH
@@ -433,7 +413,6 @@ group int gl_map_buffer_access
 	org.lwjgl.opengl.ARBBufferStorage.GL_MAP_PERSISTENT_BIT
 	org.lwjgl.opengl.ARBBufferStorage.GL_MAP_COHERENT_BIT
 	org.lwjgl.opengl.GL30C.GL_MAP_INVALIDATE_RANGE_BIT
-	org.lwjgl.opengl.GL30C.GL_MAP_INVALIDATE_BUFFER_BIT
 	org.lwjgl.opengl.GL30C.GL_MAP_UNSYNCHRONIZED_BIT
 
 # Target definition
@@ -516,7 +495,7 @@ target_method com.mojang.renderpearl.backend.opengl.DirectStateAccess blitFrameB
 	param 10 gl_buffer_mask
 	param 11 gl_filter
 
-target_method com.mojang.renderpearl.backend.opengl.GlStateManager _clear(I)V
+target_method com.mojang.renderpearl.backend.opengl.GlStateManager _clear (I)V
 	param 0 gl_buffer_mask
 target_method org.lwjgl.opengl.GL11C glClear (I)V
 	param 0 gl_buffer_mask
@@ -595,8 +574,6 @@ target_method org.lwjgl.opengl.GL11C glDrawBuffer (I)V
 	param 0 gl_framebuffer_pos
 target_method org.lwjgl.opengl.GL20C glDrawBuffers (I)V
 	param 0 gl_framebuffer_pos
-target_method org.lwjgl.opengl.GL11C glReadBuffer (I)V
-	param 0 gl_framebuffer_pos
 
 target_method org.lwjgl.opengl.GL11C glPolygonMode (II)V
 	param 0 gl_face
@@ -648,8 +625,6 @@ target_method org.lwjgl.opengl.GL32C glGetInteger64 (I)J
 	param 0 gl_get_number_pname
 
 target_method org.lwjgl.opengl.GL11C glPixelStorei (II)V
-	param 0 gl_pixel_store_pname
-target_method org.lwjgl.opengl.GL11 glPixelStorei (II)V
 	param 0 gl_pixel_store_pname
 
 target_method org.lwjgl.opengl.KHRDebug glObjectLabel (IILjava/lang/CharSequence;)V
