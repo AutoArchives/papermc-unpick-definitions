@@ -345,8 +345,9 @@ group int vk_bool
 # group int vk_vendor_id can't find those constants in LWJGL? only standard ones
 #	org.lwjgl.bgfx.BGFX.BGFX_PCI_ID_INTEL
 
-group int vk_driver_id # probably wrong
+group int vk_driver_id
 	org.lwjgl.vulkan.VK12.VK_DRIVER_ID_MOLTENVK
+	org.lwjgl.vulkan.VK12.VK_DRIVER_ID_MESA_DOZEN
 
 group long vk_handle
 	org.lwjgl.vulkan.VK10.VK_NULL_HANDLE
@@ -629,6 +630,11 @@ target_method com.mojang.renderpearl.backend.vulkan.VulkanDebug$Enabled onDebugM
 #	return vk_vendor_id
 
 target_method org.lwjgl.vulkan.VkPhysicalDeviceDriverProperties driverID ()I
+	return vk_driver_id
+
+target_method com.mojang.renderpearl.backend.vulkan.VulkanUtils$DeviceUUID <init> (III)V
+	param 0 vk_driver_id
+target_method com.mojang.renderpearl.backend.vulkan.VulkanUtils$DeviceUUID driverID ()I
 	return vk_driver_id
 
 target_field com.mojang.renderpearl.backend.vulkan.VulkanRenderPipeline pipeline J vk_handle
