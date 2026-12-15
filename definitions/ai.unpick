@@ -224,6 +224,25 @@ group long copper_golem_weathering_tick
 	net.minecraft.world.entity.animal.golem.CopperGolem.IGNORE_WEATHERING_TICK
 	net.minecraft.world.entity.animal.golem.CopperGolem.UNSET_WEATHERING_TICK
 
+group int item_pickup_delay
+	net.minecraft.world.entity.item.ItemEntity.INFINITE_PICKUP_DELAY
+
+group int item_lifetime
+	net.minecraft.world.entity.item.ItemEntity.INFINITE_LIFETIME
+
+group int zombie_villager_converting_time
+	net.minecraft.world.entity.monster.zombie.ZombieVillager.NOT_CONVERTING
+
+group int mob_age
+	net.minecraft.world.entity.AgeableMob.BABY_START_AGE
+
+group int mob_age
+	@scope class net.minecraft.world.entity.animal.sniffer.Sniffer
+	net.minecraft.world.entity.animal.sniffer.Sniffer.SNIFFER_BABY_START_AGE
+
+group int area_effect_cloud_duration
+	net.minecraft.world.entity.AreaEffectCloud.INFINITE_DURATION
+
 target_method net.minecraft.world.entity.ai.village.poi.PoiManager getInRange (Ljava/util/function/Predicate;Lnet/minecraft/core/BlockPos;ILnet/minecraft/world/entity/ai/village/poi/PoiManager$Occupancy;)Ljava/util/stream/Stream;
 	param 2 poi_range
 target_method net.minecraft.world.entity.ai.village.poi.PoiManager findAllWithType (Ljava/util/function/Predicate;Ljava/util/function/Predicate;Lnet/minecraft/core/BlockPos;ILnet/minecraft/world/entity/ai/village/poi/PoiManager$Occupancy;)Ljava/util/stream/Stream;
@@ -348,3 +367,18 @@ target_method net.minecraft.world.entity.monster.warden.Warden increaseAngerAt (
 	param 1 warden_anger_increase
 
 target_field net.minecraft.world.entity.animal.golem.CopperGolem nextWeatheringTick J copper_golem_weathering_tick
+
+target_field net.minecraft.world.entity.item.ItemEntity pickupDelay I item_pickup_delay
+target_field net.minecraft.world.entity.item.ItemEntity age I item_lifetime
+
+target_field net.minecraft.world.entity.monster.zombie.ZombieVillager villagerConversionTime I zombie_villager_converting_time
+
+target_method net.minecraft.world.entity.monster.zombie.ZombieVillager startConverting (Ljava/util/UUID;I)V
+	param 1 zombie_villager_converting_time
+
+target_method net.minecraft.world.entity.AgeableMob getBabyStartAge ()I
+	return mob_age
+target_method net.minecraft.world.entity.AgeableMob setAge (I)V
+	param 0 mob_age
+
+target_field net.minecraft.world.entity.AreaEffectCloud duration I area_effect_cloud_duration
