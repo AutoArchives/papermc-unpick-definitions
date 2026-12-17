@@ -1,5 +1,6 @@
 unpick v4
 
+#: @vf-magic-constant net.minecraft.world.level.block.Block$UpdateFlags
 group int update_flags
 	@flags
 	net.minecraft.world.level.block.Block.UPDATE_NEIGHBORS
@@ -13,6 +14,8 @@ group int update_flags
 	net.minecraft.world.level.block.Block.UPDATE_SKIP_BLOCK_ENTITY_SIDEEFFECTS
 	net.minecraft.world.level.block.Block.UPDATE_SKIP_ON_PLACE
 
+group int update_flags
+	@flags
 	net.minecraft.world.level.block.Block.UPDATE_NONE
 	net.minecraft.world.level.block.Block.UPDATE_ALL
 	net.minecraft.world.level.block.Block.UPDATE_ALL_IMMEDIATE
