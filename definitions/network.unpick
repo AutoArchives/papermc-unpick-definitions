@@ -84,6 +84,7 @@ group int team_method
 	net.minecraft.network.protocol.game.ClientboundSetPlayerTeamPacket.METHOD_JOIN
 	net.minecraft.network.protocol.game.ClientboundSetPlayerTeamPacket.METHOD_LEAVE
 
+#: @vf-magic-constant net.minecraft.world.scores.PlayerTeam$OptionFlags
 group int team_option_flags
 	@flags
 	net.minecraft.world.scores.PlayerTeam.BIT_FRIENDLY_FIRE
@@ -120,6 +121,7 @@ group int mob_effect_flags
 	net.minecraft.network.protocol.game.ClientboundUpdateMobEffectPacket.FLAG_SHOW_ICON
 	net.minecraft.network.protocol.game.ClientboundUpdateMobEffectPacket.FLAG_BLEND
 
+#: @vf-magic-constant net.minecraft.network.protocol.login.ConnectionOptionsPacket$Flags
 group int connection_option_flags
 	@flags
 	net.minecraft.network.protocol.login.ConnectionOptionsPacket.FLAG_ENCRYPTION

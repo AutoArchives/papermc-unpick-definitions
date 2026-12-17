@@ -1,5 +1,6 @@
 unpick v4
 
+#: @vf-magic-constant net.minecraft.world.entity.Entity$Flags
 group int entity_flag_index
 	net.minecraft.world.entity.Entity.FLAG_ONFIRE
 	net.minecraft.world.entity.Entity.FLAG_SHIFT_KEY_DOWN

@@ -1,5 +1,6 @@
 unpick v4
 
+#: @vf-magic-constant com.mojang.renderpearl.api.buffers.GpuBuffer$Usage
 group int gpu_buffer_usage
 	@flags
 	com.mojang.renderpearl.api.buffers.GpuBuffer.USAGE_MAP_READ
@@ -13,6 +14,7 @@ group int gpu_buffer_usage
 	com.mojang.renderpearl.api.buffers.GpuBuffer.USAGE_UNIFORM_TEXEL_BUFFER
 	com.mojang.renderpearl.api.buffers.GpuBuffer.USAGE_INDIRECT_PARAMETERS
 
+#: @vf-magic-constant com.mojang.renderpearl.api.textures.GpuTexture$Usage
 group int gpu_texture_usage
 	@flags
 	com.mojang.renderpearl.api.textures.GpuTexture.USAGE_COPY_DST
@@ -21,6 +23,7 @@ group int gpu_texture_usage
 	com.mojang.renderpearl.api.textures.GpuTexture.USAGE_RENDER_ATTACHMENT
 	com.mojang.renderpearl.api.textures.GpuTexture.USAGE_CUBEMAP_COMPATIBLE
 
+#: @vf-magic-constant com.mojang.renderpearl.api.pipeline.ColorTargetState$WriteMask
 group int color_target_write_flags
 	@flags
 	com.mojang.renderpearl.api.pipeline.ColorTargetState.WRITE_RED
@@ -28,6 +31,8 @@ group int color_target_write_flags
 	com.mojang.renderpearl.api.pipeline.ColorTargetState.WRITE_BLUE
 	com.mojang.renderpearl.api.pipeline.ColorTargetState.WRITE_ALPHA
 
+group int color_target_write_flags
+	@flags
 	com.mojang.renderpearl.api.pipeline.ColorTargetState.WRITE_COLOR
 	com.mojang.renderpearl.api.pipeline.ColorTargetState.WRITE_ALL
 	com.mojang.renderpearl.api.pipeline.ColorTargetState.WRITE_NONE

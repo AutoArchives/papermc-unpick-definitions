@@ -2,6 +2,9 @@ package io.papermc.unpick.task
 
 import daomephsta.unpick.constantmappers.datadriven.parser.v3.UnpickV3Reader
 import daomephsta.unpick.constantmappers.datadriven.parser.v3.UnpickV3Writer
+import daomephsta.unpick.constantmappers.datadriven.tree.ForwardingUnpickV3Visitor
+import daomephsta.unpick.constantmappers.datadriven.tree.GroupDefinition
+import daomephsta.unpick.constantmappers.datadriven.tree.GroupFormat
 import org.gradle.api.DefaultTask
 import org.gradle.api.file.DirectoryProperty
 import org.gradle.api.file.RegularFileProperty
@@ -24,13 +27,22 @@ abstract class GenerateUnpickData : DefaultTask() {
         files.sortBy { file -> file.absoluteFile.relativeTo(definitions.asFile.get()).path }
 
         val writer = UnpickV3Writer()
+        val transformer = object : ForwardingUnpickV3Visitor(writer) {
+            override fun visitGroupDefinition(groupDefinition: GroupDefinition) {
+                val newGroupDefinition = GroupDefinition.Builder.from(groupDefinition)
+                if (groupDefinition.flags() && groupDefinition.format() == null) {
+                    newGroupDefinition.format(GroupFormat.HEX)
+                }
+                super.visitGroupDefinition(newGroupDefinition.build())
+            }
+        }
         for (file in files) {
             if (!file.name.endsWith(".unpick")) {
                 continue
             }
 
             UnpickV3Reader(file.bufferedReader()).use { reader ->
-                reader.accept(writer)
+                reader.accept(transformer)
             }
         }
 

@@ -1,5 +1,6 @@
 unpick v4
 
+#: @vf-magic-constant net.minecraft.world.entity.EntityEvent$Value
 group int entity_event
 	net.minecraft.world.entity.EntityEvent.*
 

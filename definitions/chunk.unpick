@@ -3,6 +3,7 @@ unpick v4
 group long ticket_type_expiration
 	net.minecraft.server.level.TicketType.NO_TIMEOUT
 
+#: @vf-magic-constant net.minecraft.server.level.TicketType$Flags
 group int ticket_type_flags
 	@flags
 	net.minecraft.server.level.TicketType.FLAG_PERSIST
