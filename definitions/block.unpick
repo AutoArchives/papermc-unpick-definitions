@@ -98,3 +98,14 @@ target_method net.minecraft.world.inventory.AbstractContainerMenu getRedstoneSig
 	return redstone_level
 target_method net.minecraft.world.inventory.AbstractContainerMenu getRedstoneSignalFromContainer (Lnet/minecraft/world/Container;)I
 	return redstone_level
+
+group int block_destroy_time
+	net.minecraft.world.level.block.Block.INDESTRUCTIBLE
+	net.minecraft.world.level.block.Block.INSTANT
+
+target_method net.minecraft.world.level.block.state.BlockBehaviour$Properties strength (FF)Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;
+	param 0 block_destroy_time
+target_method net.minecraft.world.level.block.state.BlockBehaviour$Properties strength (F)Lnet/minecraft/world/level/block/state/BlockBehaviour$Properties;
+	param 0 block_destroy_time
+target_method net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase getDestroySpeed (Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;)F
+	return block_destroy_time
