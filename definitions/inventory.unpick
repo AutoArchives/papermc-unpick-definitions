@@ -28,7 +28,6 @@ group int pop_time
 
 group int tab_order_group
 	net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.RECIPE_BOOK_TAB_GROUP
-	net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.EQUIPMENT_TAB_GROUP
 	net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.CONTAINER_TAB_GROUP
 	net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.BEFORE_INPUT_TAB_GROUP
 	net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.INPUT_TAB_GROUP
@@ -39,6 +38,14 @@ group int tab_order_group
 	net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.AFTER_RESULT_TAB_GROUP
 	net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.INVENTORY_TAB_GROUP
 	net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.HOTBAR_TAB_GROUP
+
+group int tab_order_group
+	@scope class net.minecraft.client.gui.screens.inventory.AbstractContainerScreen
+	net.minecraft.client.gui.screens.inventory.AbstractContainerScreen.EQUIPMENT_TAB_GROUP
+
+group int tab_order_group
+	@scope class net.minecraft.client.gui.screens.worldselection.CreateWorldScreen
+	net.minecraft.client.gui.screens.worldselection.CreateWorldScreen.GROUP_BOTTOM
 
 group int count_limit
 	net.minecraft.world.entity.EquipmentSlot.NO_COUNT_LIMIT
