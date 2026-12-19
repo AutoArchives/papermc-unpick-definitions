@@ -21,3 +21,10 @@ group int tar_long_file_mode
 
 target_method org.apache.commons.compress.archivers.tar.TarArchiveOutputStream setLongFileMode (I)V
 	param 0 tar_long_file_mode
+
+group int jna_error
+	com.sun.jna.platform.win32.WinError.ERROR_RESOURCE_DATA_NOT_FOUND
+	com.sun.jna.platform.win32.WinError.ERROR_RESOURCE_TYPE_NOT_FOUND
+
+target_method com.sun.jna.Native getLastError ()I
+	return jna_error
