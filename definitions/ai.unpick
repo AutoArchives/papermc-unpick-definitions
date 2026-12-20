@@ -132,7 +132,7 @@ group int bonemeal_use_duration
 	net.minecraft.world.entity.ai.behavior.UseBonemeal.BONEMEALING_DURATION * 2
 
 group int
-	@scope class net.minecraft.world.entity.ai.behavior.TryFindLand # create (IF)Lnet/minecraft/world/entity/ai/behavior/BehaviorControl;
+	@scope method net.minecraft.world.entity.ai.behavior.TryFindLand create (IF)Lnet/minecraft/world/entity/ai/behavior/BehaviorControl;
 	net.minecraft.world.entity.ai.behavior.TryFindLand.COOLDOWN_TICKS
 
 group int transport_target_interact_time
@@ -242,6 +242,14 @@ group int mob_age
 
 group int area_effect_cloud_duration
 	net.minecraft.world.entity.AreaEffectCloud.INFINITE_DURATION
+
+group int mob_xp_reward
+	net.minecraft.world.entity.monster.Enemy.XP_REWARD_NONE
+	net.minecraft.world.entity.monster.Enemy.XP_REWARD_SMALL
+	net.minecraft.world.entity.monster.Enemy.XP_REWARD_MEDIUM
+	net.minecraft.world.entity.monster.Enemy.XP_REWARD_LARGE
+	net.minecraft.world.entity.monster.Enemy.XP_REWARD_HUGE
+	net.minecraft.world.entity.monster.Enemy.XP_REWARD_BOSS
 
 target_method net.minecraft.world.entity.ai.village.poi.PoiManager getInRange (Ljava/util/function/Predicate;Lnet/minecraft/core/BlockPos;ILnet/minecraft/world/entity/ai/village/poi/PoiManager$Occupancy;)Ljava/util/stream/Stream;
 	param 2 poi_range
@@ -382,3 +390,5 @@ target_method net.minecraft.world.entity.AgeableMob setAge (I)V
 	param 0 mob_age
 
 target_field net.minecraft.world.entity.AreaEffectCloud duration I area_effect_cloud_duration
+
+target_field net.minecraft.world.entity.Mob xpReward I mob_xp_reward

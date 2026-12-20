@@ -13,4 +13,4 @@ target_method net.minecraft.client.Minecraft saveReportAndShutdownSoundManager (
 	return exit_code
 target_method net.minecraft.client.Minecraft saveReport (Ljava/io/File;Lnet/minecraft/CrashReport;I)I
 	param 2 exit_code
-	return exit_code # -2 not replaced?
+	return exit_code

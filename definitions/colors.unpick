@@ -22,7 +22,7 @@ group int argb_color
 	net.minecraft.realms.RealmsScreen.COLOR_LINK_HOVER
 
 group int argb_color
-	@scope class net.minecraft.client.gui.components.EditBox # scope since it's already equals to CommonColors.TEXT_GRAY
+	@scope class net.minecraft.client.gui.components.EditBox
 	net.minecraft.client.gui.components.EditBox.DEFAULT_TEXT_COLOR
 
 group int argb_color
@@ -89,7 +89,7 @@ group int argb_color
 	@scope class net.minecraft.client.renderer.blockentity.AbstractSignRenderer
 	net.minecraft.client.renderer.blockentity.AbstractSignRenderer.BLACK_TEXT_OUTLINE_COLOR
 
-# group int argb_color # see https://github.com/FabricMC/unpick/issues/7
+#group int argb_color # todo conflict in renderLayers
 #	@scope class net.minecraft.client.renderer.entity.layers.EquipmentLayerRenderer
 #	net.minecraft.client.renderer.entity.layers.EquipmentLayerRenderer.NO_LAYER_COLOR
 

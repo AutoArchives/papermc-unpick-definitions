@@ -143,7 +143,7 @@ target_method net.minecraft.world.item.ItemStack setPopTime (I)V
 target_method net.minecraft.world.item.ItemStack getPopTime ()I
 	return pop_time
 
-#target_field net.minecraft.world.entity.EquipmentSlot countLimit I count_limit # see https://github.com/FabricMC/unpick/issues/7
+target_field net.minecraft.world.entity.EquipmentSlot countLimit I count_limit
 target_method net.minecraft.world.entity.EquipmentSlot <init> (Ljava/lang/String;ILnet/minecraft/world/entity/EquipmentSlot$Type;IIILjava/lang/String;)V
 	param 4 count_limit
 

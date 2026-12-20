@@ -1,8 +1,8 @@
 unpick v4
 
-#group int update_flags
-#	@flags
-#	net.minecraft.world.level.levelgen.feature.TreeFeature.BLOCK_UPDATE_FLAGS
+group int update_flags
+	@flags
+	net.minecraft.world.level.levelgen.feature.TreeFeature.BLOCK_UPDATE_FLAGS
 
 #: @vf-magic-constant net.minecraft.world.level.levelgen.densityfunction.DensityFunction$Axes
 group int function_axes
