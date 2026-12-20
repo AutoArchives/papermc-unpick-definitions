@@ -142,6 +142,8 @@ target_method net.minecraft.client.gui.GuiGraphicsExtractor fill (IIIII)V
 	param 4 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor fill (Lnet/minecraft/client/gui/GuiPipeline;IIIII)V
 	param 5 argb_color
+target_method net.minecraft.client.gui.GuiGraphicsExtractor outline (IIIII)V
+	param 4 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor text (Lnet/minecraft/client/gui/Font;Ljava/lang/String;III)V
 	param 4 argb_color
 target_method net.minecraft.client.gui.GuiGraphicsExtractor text (Lnet/minecraft/client/gui/Font;Ljava/lang/String;IIIZ)V
@@ -175,6 +177,8 @@ target_method net.minecraft.client.gui.components.AbstractSelectionList extractS
 
 target_field net.minecraft.client.gui.components.EditBox textColor I argb_color
 target_method net.minecraft.client.gui.components.EditBox setTextColor (I)V
+	param 0 argb_color
+target_method net.minecraft.client.gui.components.EditBox setTextColorUneditable (I)V
 	param 0 argb_color
 
 target_method net.minecraft.client.gui.components.MultiLineEditBox setTextColor (I)V
@@ -242,6 +246,9 @@ target_method net.minecraft.client.renderer.OrderedSubmitNodeCollector submitSha
 
 target_method net.minecraft.client.renderer.SubmitNodeCollection nameTag (Lorg/joml/Matrix4f;FFLnet/minecraft/util/FormattedCharSequence;IIILnet/minecraft/client/gui/Font$DisplayMode;)Lnet/minecraft/client/renderer/feature/TextFeatureRenderer$Submit;
 	param 5 argb_color
+
+target_method net.minecraft.client.renderer.debug.EnvironmentAttributeDebugRenderer colorFromValue (Ljava/lang/Object;)I
+	return argb_color
 
 target_method net.minecraft.client.renderer.debug.BeeDebugRenderer renderTextOverHive (Ljava/lang/String;Lnet/minecraft/core/BlockPos;II)V
 	param 3 argb_color

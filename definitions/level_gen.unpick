@@ -52,3 +52,11 @@ target_method net.minecraft.world.level.levelgen.structure.structures.WoodlandMa
 	param 3 mansion_grid_types
 target_method net.minecraft.world.level.levelgen.structure.structures.WoodlandMansionPieces$SimpleGrid edgesTo (III)Z
 	param 2 mansion_grid_types
+
+group int ocean_monument_index
+	net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.LEFTWING_INDEX
+	net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.RIGHTWING_INDEX
+	net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$OceanMonumentPiece.PENTHOUSE_INDEX
+
+target_method net.minecraft.world.level.levelgen.structure.structures.OceanMonumentPieces$RoomDefinition <init> (I)V
+	param 0 ocean_monument_index
