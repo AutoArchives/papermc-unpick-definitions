@@ -887,3 +887,9 @@ target_field com.mojang.renderpearl.backend.vulkan.VulkanDebug$Enabled messenger
 
 target_method org.lwjgl.vulkan.VkDescriptorImageInfo$Buffer sampler (J)Lorg/lwjgl/vulkan/VkDescriptorImageInfo$Buffer;
 	param 0 vk_handle
+
+target_method com.mojang.renderpearl.backend.vulkan.DescriptorPool allocateSet (J)J
+	return vk_handle
+
+target_method com.mojang.renderpearl.backend.vulkan.RenderPassCache getRenderPass (Lcom/mojang/renderpearl/api/pipeline/RenderPassLayout;Lcom/mojang/renderpearl/backend/vulkan/RenderPassCache$PermutationKey;)J
+	return vk_handle
